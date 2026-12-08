@@ -9564,3 +9564,57 @@ font-family: "JetBrains Mono", monospace;
     transform:
         rotate(180deg);
 }
+
+
+/* Response Console Download Button */
+
+#downloadResponseBtn {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+
+    border-radius: 13px;
+
+    cursor: pointer;
+
+    color: #38bdf8;
+
+    background: rgba(56, 189, 248, 0.08);
+
+    border: 2px solid rgba(56, 189, 248, 0.20);
+
+    transition: all 0.25s ease;
+}
+
+#downloadResponseBtn i {
+    font-size: 18px;
+}
+
+#downloadResponseBtn:hover {
+    background: rgba(56, 189, 248, 0.18);
+
+    border-color: rgba(56, 189, 248, 0.55);
+
+    color: #7dd3fc;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 4px 14px rgba(56, 189, 248, 0.15);
+}
+
+/* Download Button - Temporary Error State */
+
+#downloadResponseBtn.download-error {
+    color: #f87171;
+
+    background: rgba(239, 68, 68, 0.15);
+
+    border-color: rgba(239, 68, 68, 0.65);
+
+    box-shadow: 0 0 12px rgba(239, 68, 68, 0.20);
+}

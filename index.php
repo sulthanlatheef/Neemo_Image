@@ -802,18 +802,34 @@
         Response Console
     </p>
 
-    <div class="response-header-right">
+  
+<div class="response-header-right">
 
-        <div id="responseTimer" class="response-timer">
-            <i class="fa-regular fa-clock"></i>
-            <span>00:00</span>
-        </div>
-
-        <button id="expandResponseBtn">
-            <i class="fa-solid fa-expand"></i>
-        </button>
-
+    <div id="responseTimer" class="response-timer">
+        <i class="fa-regular fa-clock"></i>
+        <span>00:00</span>
     </div>
+
+    <!-- DOWNLOAD RESPONSE -->
+    <button
+        id="downloadResponseBtn"
+        
+        aria-label="Download Full Response"
+    >
+        <i class="fa-solid fa-download"></i>
+    </button>
+
+    <!-- EXPAND RESPONSE -->
+    <button
+        id="expandResponseBtn"
+        title="Expand Response"
+        aria-label="Expand Response"
+    >
+        <i class="fa-solid fa-expand"></i>
+    </button>
+
+</div>
+
 
 </div>
             <div class="response-wrapper">
