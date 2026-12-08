@@ -5,7 +5,7 @@ Nemo Client Version
 ===========================================
 */
 
-const NEMO_VERSION = "1.3.4 Beta";
+const NEMO_VERSION = "1.3.5 Beta";
 
 /*
 ===========================================
@@ -147,6 +147,10 @@ const logSearchInput =
 const expandResponseBtn =
     document.getElementById(
         "expandResponseBtn"
+    );
+const downloadResponseBtn =
+    document.getElementById(
+        "downloadResponseBtn"
     );
 
 const responseModal =
@@ -3175,6 +3179,54 @@ generateButtonState();
     }
 
 );
+
+
+/*
+|--------------------------------------------------------------------------
+| DOWNLOAD COMPLETE RESPONSE
+|--------------------------------------------------------------------------
+*/
+
+downloadResponseBtn.addEventListener("click", () => {
+
+    const text = fullResponseText;
+
+    // No response available
+    if (!text.trim()) {
+
+        downloadResponseBtn.classList.add("download-error");
+
+        setTimeout(() => {
+            downloadResponseBtn.classList.remove("download-error");
+        }, 2000);
+
+        return;
+    }
+
+    // Create JSON file
+    const blob = new Blob(
+        [text],
+        { type: "application/json;charset=utf-8" }
+    );
+
+    const url = URL.createObjectURL(blob);
+
+    const downloadLink = document.createElement("a");
+
+    downloadLink.href = url;
+    downloadLink.download = "Neemo-response.json";
+
+    document.body.appendChild(downloadLink);
+
+    downloadLink.click();
+
+    document.body.removeChild(downloadLink);
+
+    URL.revokeObjectURL(url);
+
+});
+
+
 
     /*
     |--------------------------------------------------------------------------
