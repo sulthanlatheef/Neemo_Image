@@ -7512,8 +7512,8 @@ IMAGE DROP CARD
 
     /* Upload Cards */
     .upload-card{
-        gap:16px;
-        padding:28.5px;
+        gap:10px;
+        padding:23.5px;
         margin-top:28px;
         border-radius:16px;
     }
@@ -9617,4 +9617,713 @@ font-family: "JetBrains Mono", monospace;
     border-color: rgba(239, 68, 68, 0.65);
 
     box-shadow: 0 0 12px rgba(239, 68, 68, 0.20);
+}
+
+
+/* =========================================================
+   NEMO - WINTER CHRISTMAS THEME
+   Premium | Subtle | Festive
+   Paste at the VERY END of your existing CSS.
+   ========================================================= */
+
+:root {
+    --night: #071426;
+    --snow: #f4f9ff;
+    --ice: #a9dcff;
+    --holly: #c8202f;
+    --pine: #1f7a4d;
+    --gold: #f2c14e;
+}
+
+/* ---------- Winter sky and snow atmosphere ---------- */
+
+body {
+    background:
+        linear-gradient(
+            180deg,
+            #06101f 0%,
+            var(--night) 55%,
+            #102b47 100%
+        ) fixed;
+
+    color: var(--snow);
+}
+
+.bg-grid {
+    background-image:
+        radial-gradient(
+            ellipse 60% 14% at 15% 102%,
+            rgba(244,249,255,.24),
+            transparent 70%
+        ),
+        radial-gradient(
+            ellipse 55% 11% at 75% 103%,
+            rgba(244,249,255,.18),
+            transparent 70%
+        );
+
+    background-size: auto;
+}
+
+.glow1 {
+    background: #7cc8ff;
+    opacity: .13;
+}
+
+.glow2 {
+    background: var(--holly);
+    opacity: .10;
+}
+
+
+/* ---------- Gentle falling snow ---------- */
+
+body::after {
+    content: "";
+
+    position: fixed;
+    inset: 0;
+
+    pointer-events: none;
+    z-index: 1000000;
+
+    opacity: .32;
+
+    background-image:
+        radial-gradient(circle, #fff 1.5px, transparent 2.5px),
+        radial-gradient(circle, #fff 1px, transparent 2px),
+        radial-gradient(circle, #dff1ff 1px, transparent 2px);
+
+    background-size:
+        260px 260px,
+        190px 190px,
+        130px 130px;
+
+    background-position:
+        20px 0,
+        90px 40px,
+        50px 70px;
+
+    animation: snowfall 26s linear infinite;
+}
+
+@keyframes snowfall {
+    to {
+        background-position:
+            20px 920px,
+            90px 720px,
+            50px 510px;
+    }
+}
+
+
+/* ---------- Frosted glass panels ---------- */
+
+.glass {
+    background-color: rgba(169,220,255,.055);
+
+    border-color: rgba(190,228,255,.17);
+
+    box-shadow:
+        inset 0 2px 0 rgba(244,249,255,.48),
+        inset 0 12px 20px -14px rgba(244,249,255,.22),
+        0 12px 30px rgba(0,0,0,.28);
+
+    transition:
+        border-color .3s ease,
+        box-shadow .3s ease;
+}
+
+.glass:hover {
+    border-color: rgba(169,220,255,.34);
+
+    box-shadow:
+        inset 0 2px 0 rgba(244,249,255,.55),
+        0 12px 30px rgba(0,0,0,.3),
+        0 0 15px rgba(169,220,255,.07);
+}
+
+
+/* ---------- Subtle Christmas lights on topbar ---------- */
+
+.topbar {
+    position: relative;
+}
+
+.topbar::before {
+    content: "";
+
+    position: absolute;
+
+    top: 3px;
+    left: 24px;
+    right: 24px;
+
+    height: 10px;
+
+    pointer-events: none;
+
+    background:
+        radial-gradient(
+            circle at 10px 5px,
+            rgba(255,70,85,.9) 3px,
+            transparent 4px
+        ),
+        radial-gradient(
+            circle at 40px 5px,
+            rgba(255,212,92,.9) 3px,
+            transparent 4px
+        ),
+        radial-gradient(
+            circle at 70px 5px,
+            rgba(56,210,127,.9) 3px,
+            transparent 4px
+        ),
+        radial-gradient(
+            circle at 100px 5px,
+            rgba(99,191,255,.9) 3px,
+            transparent 4px
+        );
+
+    background-size: 120px 10px;
+
+    filter:
+        drop-shadow(0 0 3px rgba(255,230,170,.55));
+
+    opacity: .75;
+
+    animation: twinkle 3s ease-in-out infinite;
+}
+
+@keyframes twinkle {
+    50% {
+        opacity: .45;
+    }
+}
+
+
+/* ---------- Winter headings ---------- */
+
+.logo-box h1,
+.nemo-title,
+.modal-admin-title {
+    background-image:
+        linear-gradient(
+            90deg,
+            #ffffff,
+            var(--ice) 55%,
+            #e9d69d
+        );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    text-shadow: none;
+}
+
+.nemo-title::before {
+    content: none;
+}
+
+.panel-title,
+.performance-title {
+    color: #e3f2ff;
+}
+
+
+/* ---------- General buttons ---------- */
+
+button {
+    border-color: rgba(190,228,255,.22);
+
+    transition:
+        border-color .25s ease,
+        box-shadow .25s ease,
+        filter .25s ease;
+}
+
+button:hover {
+    box-shadow:
+        0 0 15px rgba(242,193,78,.16);
+}
+
+/* LOC controls */
+
+.start-btn,
+.nemo-start {
+    background:
+        linear-gradient(135deg,#2a9d63,#14583a);
+
+    border-color: rgba(120,214,165,.65);
+}
+
+.stop-btn,
+.nemo-stop {
+    background:
+        linear-gradient(135deg,#d92d3c,#8f1220);
+
+    border-color: rgba(255,154,162,.65);
+}
+
+.restart-btn {
+    background:
+        linear-gradient(135deg,#d99a1e,#a86408);
+
+    border-color: rgba(255,224,154,.65);
+}
+
+
+/* ---------- Subtle festive upload actions ---------- */
+
+.sidebar .panel > button {
+    background:
+        linear-gradient(
+            135deg,
+            #a91c2b,
+            #c8202f,
+            #9c1927
+        );
+
+    border: 1px solid rgba(255,255,255,.38);
+
+    text-shadow:
+        0 1px 3px rgba(0,0,0,.4);
+}
+
+.sidebar .panel > button:hover {
+    background:
+        linear-gradient(
+            135deg,
+            #c8202f,
+            #df3544,
+            #a91c2b
+        );
+
+    box-shadow:
+        0 0 18px rgba(200,32,47,.20);
+}
+
+
+/* ---------- Inputs, dropdowns and uploads ---------- */
+
+input:focus,
+.log-search-input:focus {
+    border-color: rgba(242,193,78,.75);
+
+    box-shadow:
+        0 0 12px rgba(242,193,78,.16);
+}
+
+.dropdown {
+    background: #0d2038;
+
+    border-color: rgba(169,220,255,.2);
+}
+
+.upload-card,
+.upload-drop-card {
+    border-color: rgba(169,220,255,.22);
+
+    background: rgba(169,220,255,.035);
+}
+
+.upload-card:hover,
+.upload-drop-card:hover {
+    border-color: rgba(242,193,78,.55);
+
+    background: rgba(242,193,78,.045);
+}
+
+.upload-icon {
+    background: rgba(31,122,77,.24);
+
+    color: #8ff0bd;
+}
+
+.upload-drop-icon {
+    color: var(--ice);
+}
+
+
+/* ---------- Consoles ---------- */
+
+pre,
+#logContainer,
+.modal-log-container,
+.modal-response-container {
+    background: #04101f;
+
+    border-color: rgba(169,220,255,.16);
+}
+
+pre {
+    color: #9ff0c4;
+}
+
+
+/* ---------- Environment monitoring ---------- */
+
+.performance-panel {
+    background:
+        linear-gradient(
+            180deg,
+            #102a47,
+            #061426
+        );
+
+    border-color: rgba(190,228,255,.18);
+}
+
+.performance-graph-container::before {
+    background:
+        linear-gradient(
+            180deg,
+            transparent,
+            rgba(242,193,78,.8) 15%,
+            rgba(31,122,77,.8) 50%,
+            rgba(200,32,47,.8) 85%,
+            transparent
+        );
+}
+
+/* CPU */
+
+.performance-panel:not(.offline-performance)
+.graph-point:has(#cpuUsage) .point-dot {
+    background: #ff6571;
+
+    box-shadow:
+        0 0 12px rgba(255,70,85,.75);
+}
+
+/* RAM */
+
+.performance-panel:not(.offline-performance)
+.graph-point:has(#ramUsage) .point-dot {
+    background: var(--gold);
+
+    box-shadow:
+        0 0 12px rgba(242,193,78,.7);
+}
+
+/* Internet */
+
+.performance-panel:not(.offline-performance)
+.graph-point:has(#internetSpeed) .point-dot {
+    background: #38d27f;
+
+    box-shadow:
+        0 0 12px rgba(56,210,127,.7);
+}
+
+.point-value,
+.weather-temp {
+    background-image:
+        linear-gradient(
+            90deg,
+            #fff,
+            var(--ice)
+        );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+/* ---------- Small winter accents ---------- */
+
+::-webkit-scrollbar-thumb,
+#virtualViewport::-webkit-scrollbar-thumb,
+.modal-log-container::-webkit-scrollbar-thumb {
+    background-color: rgba(169,220,255,.65);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: var(--ice);
+}
+
+.progress-fill {
+    background:
+        repeating-linear-gradient(
+            135deg,
+            #c8202f 0 8px,
+            #f4f9ff 8px 16px
+        );
+}
+
+.logs-refresh-btn,
+#downloadResponseBtn {
+    color: var(--ice);
+}
+
+.nemo-footer span {
+    color: var(--gold);
+}
+
+.nemo-footer::before {
+    content: "❄ ";
+
+    color: var(--ice);
+}
+
+.nemo-footer::after {
+    content: " ❄";
+
+    color: var(--ice);
+}
+
+
+/* ---------- Reduced motion accessibility ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+
+    body::after,
+    .topbar::before {
+        animation: none !important;
+    }
+}
+
+/* =========================================================
+   END - NEMO WINTER CHRISTMAS THEME
+   ========================================================= */
+/* =====================================
+   NEMO WINTER EDITION - CHRISTMAS CAP
+===================================== */
+
+.neemo-winter-character {
+    position: relative;
+    width: 680px;
+    height: 680px;
+    margin-top: -118px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.neemo-christmas-cap {
+    position: absolute;
+    width: 150px;
+    height: 150px;
+
+    /* Adjust these to align with Neemo's head */
+    top: 38px;
+    left: 52%;
+
+    transform: translateX(-50%);
+
+    z-index: 5;
+    pointer-events: none;
+}
+/* =====================================
+   NEMO WINTER EDITION - LOGS SNOWMAN
+===================================== */
+
+.logs-snowman {
+    position: absolute;
+    bottom: -53px;
+    right: -50px;
+
+    width: 260px;
+    height: 260px;
+
+    z-index: 5;
+    pointer-events: none;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    opacity: 1;
+}
+
+.logs-snowman lottie-player {
+    width: 100%;
+    height: 100%;
+}
+
+/* Responsive sizing */
+@media (max-width: 768px) {
+    .logs-snowman {
+        width: 150px;
+        height: 150px;
+        right: 5px;
+        bottom: 5px;
+    }
+}
+
+/* =====================================
+   NEMO WINTER EDITION - ENVIRONMENT SANTA
+===================================== */
+
+.performance-panel {
+    position: relative;
+}
+
+.environment-santa {
+    position: absolute;
+
+    top: 42px;
+    left: 38px;
+
+    width: 500px;
+    height: 500px;
+
+    z-index: 6;
+    pointer-events: none;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.environment-santa lottie-player {
+    width: 100%;
+    height: 100%;
+}
+
+/* Responsive sizing */
+@media (max-width: 768px) {
+    .environment-santa {
+        width: 115px;
+        height: 115px;
+        top: 45px;
+        left: 28px;
+    }
+}
+
+
+/* ================================================
+   NEEMO WINTER - SNOW-COVERED LIVE LOGS PANEL
+================================================ */
+
+/* Main outer panel */
+/* .logs-panel {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    border: 1px solid rgba(255, 255, 255, 0.95);
+
+    box-shadow:
+        0 10px 30px rgba(125, 180, 220, 0.2),
+        inset 0 0 22px rgba(150, 195, 230, 0.35);
+} */
+
+/* ================================================
+   SNOW SURFACE
+   Top snow cap + front/back snowbanks + powder grain
+================================================ */
+/* =========================================
+   CHRISTMAS TREE - ENVIRONMENT CONSOLE
+========================================= */
+
+.performance-panel {
+    position: relative;
+}
+
+.environment-christmas-tree {
+    position: absolute;
+
+    right: 0px;
+    bottom: 60px;
+
+    width: 140px;
+    height: 140px;
+
+    z-index: 6;
+    pointer-events: none;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.environment-christmas-tree lottie-player {
+    width: 100%;
+    height: 100%;
+}
+
+/* Responsive sizing */
+@media (max-width: 1200px) {
+    .environment-christmas-tree {
+        width: 125px;
+        height: 125px;
+        right: 8px;
+        bottom: 60px;
+    }
+}
+
+
+/* =========================================
+   SMOOTH WINTER HOVER - UPLOAD ACTIONS
+========================================= */
+
+#uploadImageBtn,
+#uploadHtmlCssBtn {
+    background-size: 200% 200%;
+    background-position: 0% 50%;
+
+    transition:
+        transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+        background-position 0.6s ease,
+        box-shadow 0.45s ease,
+        border-color 0.45s ease,
+        filter 0.45s ease;
+    
+    will-change: transform;
+}
+
+/* Smooth hover */
+#uploadImageBtn:hover,
+#uploadHtmlCssBtn:hover {
+    background-position: 100% 50%;
+
+    transform: translateY(-2px);
+
+    border-color: rgba(255, 220, 220, 0.75);
+
+    box-shadow:
+        0 8px 22px rgba(200, 32, 47, 0.22),
+        0 0 18px rgba(200, 32, 47, 0.12);
+
+    filter: brightness(1.08);
+}
+
+/* Subtle icon movement */
+#uploadImageBtn i,
+#uploadHtmlCssBtn i {
+    transition:
+        transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+        filter 0.4s ease;
+}
+
+#uploadImageBtn:hover i {
+    transform: translateY(-2px) scale(1.08);
+}
+
+#uploadHtmlCssBtn:hover i {
+    transform: translateY(-2px) scale(1.08);
+}
+
+/* Smooth click feedback */
+#uploadImageBtn:active,
+#uploadHtmlCssBtn:active {
+    transform: translateY(0) scale(0.98);
+
+    box-shadow:
+        0 2px 8px rgba(200, 32, 47, 0.16);
+
+    transition-duration: 0.12s;
+}
+
+/* Respect reduced-motion preference */
+@media (prefers-reduced-motion: reduce) {
+    #uploadImageBtn,
+    #uploadHtmlCssBtn,
+    #uploadImageBtn i,
+    #uploadHtmlCssBtn i {
+        transition: none;
+    }
 }

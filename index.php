@@ -408,7 +408,29 @@
    <div class="vertical-console-title">
         ENVIRONMENT CONSOLE
     </div>
-<div class="weather-overlay"></div>
+
+    <!-- CHRISTMAS SANTA ANIMATION -->
+<div class="environment-santa">
+
+    <lottie-player
+        src="https://lottie.host/d37490de-249d-4f5f-9e7d-c06ecdc7ebfa/q3NKu8Za7D.json"
+        background="transparent"
+        speed="0.7"
+        loop
+        autoplay>
+    </lottie-player>
+
+</div>
+<!-- CHRISTMAS TREE ANIMATION -->
+<div class="environment-christmas-tree">
+    <lottie-player
+        src="https://lottie.host/29882f23-dec2-4f21-8dde-99ea37d796a4/Q171Zai7rP.json"
+        background="transparent"
+        speed="0.8"
+        loop
+        autoplay>
+    </lottie-player>
+</div>
 
     <!-- TOP HEADER -->
 
@@ -649,7 +671,7 @@
 
     </div>
      <div class="nemo-footer">
-        © 2026 Neemo <span id="nemoVersion_footer"></span> • All Rights Reserved
+        © 2026 Neemo <span id="nemoVersion_footer"></span> • Winter Pack
     </div>
 
 </div>
@@ -702,7 +724,7 @@
             <div>
 
     <h2 class="nemo-title">
-        Meet Neemo — The Image To Form Converter
+        ❄ NEEMO -  Winter Edition / December 2026 ❄ 
     </h2>
 
     <p class="nemo-subtitle">
@@ -792,7 +814,18 @@
 </div>
 
 </div>
+<!-- CHRISTMAS SNOWMAN -->
+<div class="logs-snowman">
 
+    <lottie-player
+        src="https://lottie.host/88877b84-4cda-40f8-9cff-75f15c1aa2b8/TZOUS1WPdl.json"
+        background="transparent"
+        speed="1"
+        loop
+        autoplay>
+    </lottie-player>
+
+</div>
 </div>
 
 <div class="response glass">
@@ -837,21 +870,35 @@
                 <pre id="responseBox">
                     
 
-    <div class="empty-state">
-        
+   <div class="empty-state">
 
+    <div class="neemo-winter-character">
+
+        <!-- Existing Neemo Animation -->
         <lottie-player
-            src="https://lottie.host/7366b9f9-d6e4-42ef-8282-8e49255938cc/c6IwXDOqYl.json"
+            src="https://lottie.host/8e6dbcbb-ae90-4ce1-bad0-6ab56e50fd7c/wQjwSlFTKp.json"
             background="transparent"
             speed="1"
-            style="width: 400px; height: 400px; margin-top:-118px;"
+            style="width:400px;height:400px;"
             loop
             autoplay
         ></lottie-player>
 
-        <div class="empty-text">
-            
-        </div>
+        <!-- Christmas Cap -->
+        <lottie-player
+            class="neemo-christmas-cap"
+            src="https://lottie.host/068bd0f5-291f-4e3b-8ab4-55882ef33da5/G2CUIwFHQu.json"
+            background="transparent"
+            speed="1"
+            loop
+            autoplay
+        ></lottie-player>
+
+    </div>
+
+    <div class="empty-text"></div>
+
+</div>
 
     </div>
 
